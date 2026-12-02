@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CampusFest — College Event Management</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a href="#home" class="logo">Campus
+  <span>Fest</span>
+  </a>
+  <nav>
+    <a href="#events">Events</a><a href="#schedule">Schedule</a><a href="#about">About</a><a href="#register" class="btn small">Register</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="college-photo">
+        <img src="Screenshot 2026-12-02 210303.png" alt="NRI University">
+    </div>
+  <p class="tag">Annual College Fest · March 12–14, 2027</p>
+  <h1>Dr.RVR.NRI UNIVERSITY.<br><span>PATH OF SUCCESS.</span></h1>
+  <p class="lead">One place to discover, register for and manage every event on campus — tech talks, cultural nights, sports and workshops.</p>
+  <div class="actions"><a href="#events" class="btn">Explore Events</a><a href="#register" class="btn ghost">Register Now</a></div>
+  <div class="stats">
+    <div><b>40+</b><small>Events</small></div><div><b>3</b><small>Days</small></div><div><b>5000+</b><small>Students</small></div><div><b>25</b><small>Clubs</small></div>
+  </div>
+</section>
+
+<section id="events" class="section">
+  <h2>Upcoming Events</h2>
+  <div class="grid">
+    <article class="card c1"><span class="cat">Technical</span><h3>CodeSprint Hackathon</h3><p>24-hour coding challenge for teams of up to four.</p><div class="meta">📅 Mar 12 · 📍 CS Block Lab 3</div></article>
+    <article class="card c2"><span class="cat">Cultural</span><h3>Rhythm Night</h3><p>Dance and music performances by college clubs.</p><div class="meta">📅 Mar 13 · 📍 Open Air Theatre</div></article>
+    <article class="card c3"><span class="cat">Sports</span><h3>Inter-College Cricket</h3><p>T20 knockout tournament across 12 colleges.</p><div class="meta">📅 Mar 12–14 · 📍 Main Ground</div></article>
+    <article class="card c4"><span class="cat">Workshop</span><h3>Robotics Bootcamp</h3><p>Build and program your first line-follower robot.</p><div class="meta">📅 Mar 13 · 📍 ECE Seminar Hall</div></article>
+    <article class="card c1"><span class="cat">Literary</span><h3>Debate Championship</h3><p>Sharpen your arguments on current affairs.</p><div class="meta">📅 Mar 14 · 📍 Auditorium</div></article>
+    <article class="card c2"><span class="cat">Cultural</span><h3>Fashion Walk</h3><p>Theme-based ramp show with prizes for best team.</p><div class="meta">📅 Mar 14 · 📍 Main Stage</div></article>
+  </div>
+</section>
+
+<section id="schedule" class="section alt">
+  <h2>Fest Schedule</h2>
+  <table>
+    <thead><tr><th>Day</th><th>Time</th><th>Event</th><th>Venue</th></tr></thead>
+    <tbody>
+      <tr><td>Day 1</td><td>9:00 AM</td><td>Inauguration Ceremony</td><td>Auditorium</td></tr>
+      <tr><td>Day 1</td><td>11:00 AM</td><td>CodeSprint Hackathon begins</td><td>CS Block</td></tr>
+      <tr><td>Day 2</td><td>10:00 AM</td><td>Robotics Bootcamp</td><td>ECE Hall</td></tr>
+      <tr><td>Day 2</td><td>6:00 PM</td><td>Rhythm Night</td><td>Open Air Theatre</td></tr>
+      <tr><td>Day 3</td><td>2:00 PM</td><td>Debate Championship</td><td>Auditorium</td></tr>
+      <tr><td>Day 3</td><td>7:00 PM</td><td>Prize Distribution &amp; Closing</td><td>Main Stage</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="about" class="section">
+  <h2>Why CampusFest?</h2>
+  <div class="features">
+    <div><h3>🗂️ Easy Organising</h3><p>Coordinators create events, set venues and track seats.</p></div>
+    <div><h3>🎟️ Quick Registration</h3><p>Students sign up for events in under a minute.</p></div>
+    <div><h3>📢 Instant Updates</h3><p>Schedule changes and results announced to everyone.</p></div>
+  </div>
+</section>
+
+<section id="register" class="section alt">
+  <h2>Register for an Event</h2>
+  <form class="form" onsubmit="event.preventDefault(); this.innerHTML='<p class=done>🎉 Thanks! Your registration has been received.</p>';">
+    <label>Full Name<input type="text" required placeholder="Your name"></label>
+    <label>Roll Number<input type="text" required placeholder="e.g. 21CS045"></label>
+    <label>Email<input type="email" required placeholder="you@college.edu"></label>
+    <label>Department<select required><option value="">Select</option><option>CSE</option><option>ECE</option><option>EEE</option><option>Mechanical</option><option>Civil</option></select></label>
+    <label class="full">Event<select required><option value="">Choose an event</option><option>CodeSprint Hackathon</option><option>Rhythm Night</option><option>Inter-College Cricket</option><option>Robotics Bootcamp</option><option>Debate Championship</option><option>Fashion Walk</option></select></label>
+    <button class="btn full" type="submit">Submit Registration</button>
+  </form>
+</section>
+
+<footer>© 2027 CampusFest · College Event Management · contact@campusfest.edu</footer>
+</body>
+</html>
